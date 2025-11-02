@@ -1,0 +1,32 @@
+{
+  "products": [
+    {
+      "img": "https://placehold.co/600x400",
+      "desc": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "price": 250,
+      "id": 1,
+      "isNew": false
+    },
+    {
+      "img": "https://placehold.co/600x400",
+      "desc": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "price": 250,
+      "id": 2,
+      "isNew": true
+    },
+    {
+      "img": "https://placehold.co/600x400",
+      "desc": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "price": 450,
+      "id": 3,
+      "isNew": false
+    },
+    {
+      "img": "https://placehold.co/600x400",
+      "desc": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "price": 450,
+      "id": 4,
+      "isNew": false
+    }
+  ]
+}
